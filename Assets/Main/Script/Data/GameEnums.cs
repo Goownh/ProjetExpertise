@@ -29,5 +29,10 @@ public enum BuildingType
     Wall, Floor, Roof, Angle
 }
 
+public enum PanelType
+{
+    HUD, Pause
+}
+
 
 

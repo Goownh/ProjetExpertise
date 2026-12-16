@@ -12,7 +12,8 @@ public class ClientRrequestSO : ScriptableObject
     [SerializeField] private List<WeatherType> EnvironmentalConstraints;
     
     [Header("Rewards")]
-    [SerializeField] private float CoinsReward;
+    [SerializeField] public float CoinsReward;
+    [SerializeField] public float FameReward;
     
 
 }

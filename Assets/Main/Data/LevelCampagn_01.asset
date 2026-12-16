@@ -16,4 +16,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 92094c12053b5b74c91738832ed9cc52, type: 2}
   Weathers: 000000000100000003000000i
   AmountRankMax: 100
-  ClientRequest: {fileID: 0}
+  ClientRequest: {fileID: 11400000, guid: 681809561572e6649b9852f8b11bcd3a, type: 2}

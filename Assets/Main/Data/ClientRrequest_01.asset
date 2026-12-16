@@ -16,3 +16,4 @@ MonoBehaviour:
   MaxParts: 10
   EnvironmentalConstraints: 010000000200000003000000i
   CoinsReward: 150
+  FameReward: 150
