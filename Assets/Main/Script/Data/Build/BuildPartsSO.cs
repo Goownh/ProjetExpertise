@@ -10,8 +10,8 @@ public class BuildPartSO : ScriptableObject
     [SerializeField] private BuildingType type;
     
     [Header("Gameplay")]
-    [SerializeField, Min(0)] private int prince;
-    [SerializeField] private BuildingMaterailSO  materail;
+    [SerializeField, Min(0)] private int price;
+    [SerializeField] private BuildingMaterailSO  material;
     [SerializeField] private bool isUnlockedByDefault;
     
     [Header("Visuel")]
@@ -20,8 +20,8 @@ public class BuildPartSO : ScriptableObject
     //Getter -- PAS DE SETTER
     public string PartId => partId;
     public BuildingType Type => type;
-    public int Prince => prince;
-    public BuildingMaterailSO Materail => materail;
+    public int Price => price;
+    public BuildingMaterailSO Material => material;
     public bool IsUnlockedByDefault => isUnlockedByDefault;
     public GameObject Prefab => prefab;
 

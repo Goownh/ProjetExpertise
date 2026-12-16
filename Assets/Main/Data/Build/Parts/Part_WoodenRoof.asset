@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a21dae06e227cb54982a0111dd30794a, type: 3}
   m_Name: Part_WoodenRoof
   m_EditorClassIdentifier: Assembly-CSharp::BuildPartSO
-  partId: 01
-  type: 2
-  prince: 50
-  materail: {fileID: 11400000, guid: 6aa69c4bdc78966418dc0bb20066b023, type: 2}
+  partId: 03
+  type: 3
+  price: 0
+  material: {fileID: 11400000, guid: 6aa69c4bdc78966418dc0bb20066b023, type: 2}
   isUnlockedByDefault: 1
-  prefab: {fileID: 0}
+  prefab: {fileID: 488107457511111778, guid: f9d9b9a21e06c854a915c1c84fe091ed, type: 3}
