@@ -3,7 +3,7 @@
     "name": "GameInputActions",
     "maps": [
         {
-            "name": "Gameplay",
+            "name": "Building",
             "id": "56e222a5-2a82-4d63-b2cf-9371f465b077",
             "actions": [
                 {
@@ -35,52 +35,11 @@
                     "interactions": "",
                     "initialStateCheck": true,
                     "priority": 0
-                }
-            ],
-            "bindings": [
-                {
-                    "name": "",
-                    "id": "44675d9d-f470-4ccb-90d7-5089470b4f32",
-                    "path": "",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "TouchPress",
-                    "isComposite": false,
-                    "isPartOfComposite": false
                 },
                 {
-                    "name": "",
-                    "id": "fc187a92-6d22-4f91-8f70-533cd55509aa",
-                    "path": "",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "TouchPosition01",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "4a2dc988-6dce-4fa6-8f3a-098a45d19bd2",
-                    "path": "",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "TouchPosition02",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                }
-            ]
-        },
-        {
-            "name": "Test",
-            "id": "11144ca0-2efe-4390-a77f-24534656df85",
-            "actions": [
-                {
-                    "name": "New action",
+                    "name": "Back",
                     "type": "Button",
-                    "id": "79854919-5e65-4dc6-b960-f53200273f0c",
+                    "id": "ae7418c1-a86d-4a75-9959-7508fa953dd7",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -91,12 +50,95 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "b91dbf8c-c6e1-4c4a-82a9-c81cd9d294ad",
+                    "id": "330c3483-47f7-405c-9625-0a0106c59642",
+                    "path": "<Pointer>/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TouchPress",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "fc187a92-6d22-4f91-8f70-533cd55509aa",
+                    "path": "<Touchscreen>/touch0/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TouchPosition01",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4a2dc988-6dce-4fa6-8f3a-098a45d19bd2",
+                    "path": "<Touchscreen>/touch1/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TouchPosition02",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f2242a96-b0b2-459f-b387-5e44c300d993",
                     "path": "",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "New action",
+                    "action": "Back",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Testing",
+            "id": "11144ca0-2efe-4390-a77f-24534656df85",
+            "actions": [
+                {
+                    "name": "Blow",
+                    "type": "Button",
+                    "id": "79854919-5e65-4dc6-b960-f53200273f0c",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Shake",
+                    "type": "Button",
+                    "id": "a02313f7-7b4c-4d33-b469-04d5d21db55b",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "d8347da9-1713-471e-8047-b51cfad1bc84",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Blow",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d5dd86b3-0109-4653-bcd1-5e5d80777c8f",
+                    "path": "<Giroscope>/angularVelocity",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Shake",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
